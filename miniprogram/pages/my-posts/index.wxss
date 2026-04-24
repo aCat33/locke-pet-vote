@@ -1,0 +1,60 @@
+.status-card {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 12px;
+}
+
+.status-card__image {
+  width: 96px;
+  height: 96px;
+  border-radius: 8px;
+  background: #e2e0f5;
+}
+
+.status-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.status-card__top {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+.status-card__content {
+  flex: 1;
+  color: #2d2b40;
+  line-height: 22px;
+}
+
+.status-badge {
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.status-badge--0 {
+  background: #f3efff;
+  color: #7a7893;
+}
+
+.status-badge--1 {
+  background: #edf9f1;
+  color: #65d391;
+}
+
+.status-badge--2 {
+  background: #fff2f2;
+  color: #ef7c7c;
+}
+
+.status-card__meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  color: #7a7893;
+  font-size: 12px;
+}

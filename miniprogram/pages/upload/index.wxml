@@ -1,0 +1,45 @@
+<view class="page-shell">
+  <view class="hero-title">
+    <text class="hero-title__accent">↑</text>
+    <text>上传我的作品</text>
+  </view>
+
+  <view class="panel">
+    <view class="panel-title">选择分类</view>
+    <view class="capsule-group">
+      <view
+        wx:for="{{typeOptions}}"
+        wx:key="value"
+        class="capsule-item {{selectedType === item.value ? 'capsule-item--active' : ''}}"
+        data-value="{{item.value}}"
+        bindtap="selectType"
+      >
+        {{item.label}}
+      </view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="panel-title">上传图片</view>
+    <view class="upload-box" bindtap="chooseImage">
+      <image wx:if="{{imagePath}}" class="upload-box__preview" src="{{imagePath}}" mode="aspectFill" />
+      <view wx:else class="upload-box__placeholder">点击上传图片 / 拍照</view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="panel-title">一句话介绍</view>
+    <textarea
+      class="intro-input"
+      placeholder="写一句搞笑 / 炫酷的介绍吧（10-30 字）"
+      maxlength="30"
+      value="{{content}}"
+      bindinput="onContentInput"
+    />
+    <view class="intro-count">{{contentLength}} / 30</view>
+  </view>
+
+  <button class="action-button" disabled="{{!canSubmit || submitting}}" bindtap="submitPost">
+    {{submitting ? '提交中...' : '提交审核'}}
+  </button>
+</view>

@@ -1,0 +1,35 @@
+.vote-card {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 12px;
+}
+
+.vote-card__image {
+  width: 96px;
+  height: 96px;
+  border-radius: 8px;
+  background: #e2e0f5;
+}
+
+.vote-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.vote-card__content {
+  color: #2d2b40;
+  line-height: 22px;
+}
+
+.vote-card__meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  color: #7a7893;
+  font-size: 12px;
+}
+
+.vote-card__liked {
+  color: #ffb86c;
+}

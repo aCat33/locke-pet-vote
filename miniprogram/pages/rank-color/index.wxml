@@ -1,0 +1,56 @@
+<view class="page-shell">
+  <view class="hero-title">
+    <text class="hero-title__accent">✦</text>
+    <text>{{pageTitle}}</text>
+  </view>
+
+  <view class="panel">
+    <view class="capsule-group">
+      <view
+        wx:for="{{modes}}"
+        wx:key="key"
+        class="capsule-item {{currentMode === item.key ? 'capsule-item--active' : ''}}"
+        data-mode="{{item.key}}"
+        bindtap="onSwitchMode"
+      >
+        {{item.label}}
+      </view>
+    </view>
+  </view>
+
+  <block wx:if="{{list.length}}">
+    <view
+      wx:for="{{list}}"
+      wx:key="id"
+      class="card rank-card"
+      data-id="{{item.id}}"
+      bindtap="openDetail"
+    >
+      <image class="rank-card__image" src="{{item.image}}" mode="aspectFill" />
+      <view class="rank-card__content">
+        <view class="rank-card__main">
+          <text class="rank-card__text">{{item.content}}</text>
+          <view
+            class="rank-card__like {{item.hasLiked ? 'rank-card__like--disabled' : ''}}"
+            catchtap="onLike"
+            data-id="{{item.id}}"
+            data-index="{{index}}"
+          >
+            <text>{{item.hasLiked ? '♥' : '♡'}}</text>
+            <text>{{item.likeCount}}</text>
+          </view>
+        </view>
+        <view class="rank-card__footer">
+          <text class="badge">{{item.timeText}}</text>
+          <text class="rank-card__tag">{{item.typeLabel}}</text>
+        </view>
+      </view>
+    </view>
+  </block>
+
+  <view wx:elif="{{loading}}" class="loading-state">正在加载榜单...</view>
+  <view wx:elif="{{errorMessage}}" class="error-state">{{errorMessage}}</view>
+  <view wx:else class="empty-state">还没有通过审核的作品，快来抢先上传。</view>
+
+  <button wx:if="{{hasMore && !loading}}" class="load-more" bindtap="loadMore">加载更多</button>
+</view>

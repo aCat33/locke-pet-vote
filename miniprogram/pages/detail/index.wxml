@@ -1,0 +1,24 @@
+<view class="page-shell">
+  <view class="card detail-card" wx:if="{{item}}">
+    <image class="detail-card__image" src="{{item.image}}" mode="aspectFill" />
+    <view class="detail-card__body">
+      <view class="detail-card__content">{{item.content}}</view>
+      <view class="detail-card__meta">
+        <text class="badge">{{item.timeText}}</text>
+        <text class="detail-card__count">当前票数 {{item.likeCount}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view wx:elif="{{loading}}" class="loading-state">正在加载作品详情...</view>
+  <view wx:else class="error-state">作品不存在或已下架</view>
+
+  <view class="detail-actions" wx:if="{{item}}">
+    <button class="detail-actions__vote" disabled="{{item.hasLiked}}" bindtap="onLike">
+      {{item.hasLiked ? '已投票' : '♥ 点赞投票'}}
+    </button>
+    <button class="detail-actions__share" open-type="share">分享好友</button>
+  </view>
+
+  <view class="detail-report" wx:if="{{item}}" bindtap="onReport">举报</view>
+</view>

@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/rank-ugly/index",
+    "pages/rank-color/index",
+    "pages/upload/index",
+    "pages/my/index",
+    "pages/detail/index",
+    "pages/rules/index",
+    "pages/my-posts/index",
+    "pages/my-votes/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#F5F6FF",
+    "navigationBarTitleText": "洛克炫丑炫彩榜",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F5F6FF"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#B4B2CC",
+    "selectedColor": "#6B5BED",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/rank-ugly/index",
+        "text": "炫丑榜"
+      },
+      {
+        "pagePath": "pages/rank-color/index",
+        "text": "炫彩榜"
+      },
+      {
+        "pagePath": "pages/upload/index",
+        "text": "上传"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

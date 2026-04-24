@@ -1,0 +1,66 @@
+.rank-card {
+  margin-top: 12px;
+}
+
+.rank-card__image {
+  display: block;
+  width: 100%;
+  height: 328px;
+  background: #e2e0f5;
+}
+
+.rank-card__content {
+  padding: 16px;
+}
+
+.rank-card__main {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.rank-card__text {
+  flex: 1;
+  color: #2d2b40;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.rank-card__like {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 72px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: #fff4e7;
+  color: #ffb86c;
+  font-size: 14px;
+  justify-content: center;
+}
+
+.rank-card__like--disabled {
+  background: #f3f2fb;
+  color: #b4b2cc;
+}
+
+.rank-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.rank-card__tag {
+  color: #7a7893;
+  font-size: 12px;
+}
+
+.load-more {
+  margin-top: 12px;
+  border: 1px solid #e2e0f5;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #6b5bed;
+  font-size: 14px;
+}

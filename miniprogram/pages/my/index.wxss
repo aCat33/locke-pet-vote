@@ -1,0 +1,90 @@
+.profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 16px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #6b5bed, #8477f6);
+  color: #ffffff;
+  box-shadow: 0 14px 28px rgba(107, 91, 237, 0.18);
+}
+
+.profile-hero__avatar {
+  width: 48px;
+  height: 48px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 24px;
+}
+
+.profile-hero__meta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-hero__name {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.profile-hero__level {
+  font-size: 12px;
+  opacity: 0.86;
+}
+
+.profile-hero__button {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 32px;
+}
+
+.entry-list {
+  margin-top: 12px;
+}
+
+.entry-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding: 16px;
+  border: 1px solid #e2e0f5;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.entry-card__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.entry-card__icon {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  align-items: center;
+  justify-content: center;
+  background: #f0edff;
+  color: #6b5bed;
+  font-size: 12px;
+}
+
+.entry-card__arrow,
+.my-tip {
+  color: #7a7893;
+}
+
+.my-tip {
+  margin-top: 16px;
+  padding: 0 8px;
+  font-size: 12px;
+  line-height: 20px;
+  text-align: center;
+}

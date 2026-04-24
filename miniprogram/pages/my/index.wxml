@@ -1,0 +1,22 @@
+<view class="page-shell">
+  <view class="profile-hero">
+    <image class="profile-hero__avatar" src="{{userInfo.avatarUrl}}" mode="aspectFill" />
+    <view class="profile-hero__meta">
+      <text class="profile-hero__name">{{userInfo.nickName}}</text>
+      <text class="profile-hero__level">Lv. 洛克训练师</text>
+    </view>
+    <button wx:if="{{canUseProfile}}" class="profile-hero__button" bindtap="getProfile">同步昵称</button>
+  </view>
+
+  <view class="entry-list">
+    <view wx:for="{{entries}}" wx:key="path" class="entry-card" data-path="{{item.path}}" bindtap="openEntry">
+      <view class="entry-card__left">
+        <text class="entry-card__icon">{{item.icon}}</text>
+        <text>{{item.label}}</text>
+      </view>
+      <text class="entry-card__arrow">></text>
+    </view>
+  </view>
+
+  <view class="my-tip">每人每24小时限上传1张，投票后不可撤销，作品经审核后展示</view>
+</view>

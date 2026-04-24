@@ -1,0 +1,22 @@
+<view class="page-shell">
+  <view
+    wx:for="{{list}}"
+    wx:key="id"
+    class="card vote-card"
+    data-id="{{item.id}}"
+    bindtap="openDetail"
+  >
+    <image class="vote-card__image" src="{{item.image}}" mode="aspectFill" />
+    <view class="vote-card__body">
+      <view class="vote-card__content">{{item.content}}</view>
+      <view class="vote-card__meta">
+        <text>{{item.timeText}}</text>
+        <text class="vote-card__liked">已投票 · {{item.likeCount}} 票</text>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{loading}}" class="loading-state">正在加载...</view>
+  <view wx:elif="{{!list.length}}" class="empty-state">你还没有给任何作品投票。</view>
+  <button wx:if="{{hasMore && !loading}}" class="load-more" bindtap="loadMore">加载更多</button>
+</view>
